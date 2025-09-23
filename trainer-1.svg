@@ -1,0 +1,38 @@
+<svg width="400" height="500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grad1)" />
+  
+  <!-- Trainer Silhouette -->
+  <g fill="#333">
+    <!-- Head and Body -->
+    <circle cx="200" cy="150" r="70" />
+    <rect x="150" y="220" width="100" height="180" rx="10" />
+    
+    <!-- Arms -->
+    <rect x="100" y="230" width="50" height="120" rx="20" />
+    <rect x="250" y="230" width="50" height="120" rx="20" />
+    
+    <!-- Legs -->
+    <rect x="150" y="400" width="40" height="100" rx="10" />
+    <rect x="210" y="400" width="40" height="100" rx="10" />
+  </g>
+  
+  <!-- Fitness Elements -->
+  <g fill="#ff4d4d">
+    <!-- Dumbbell -->
+    <circle cx="90" cy="350" r="20" />
+    <circle cx="40" cy="350" r="20" />
+    <rect x="40" y="340" width="50" height="20" />
+  </g>
+  
+  <!-- Name Tag -->
+  <rect x="125" y="450" width="150" height="30" rx="5" fill="#ff4d4d" />
+  <text x="200" y="472" font-family="Arial" font-size="16" fill="#ffffff" text-anchor="middle">John Smith</text>
+  
+  <text x="200" y="30" font-family="Arial" font-size="20" font-weight="bold" fill="#333" text-anchor="middle">Strength & Conditioning</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grad1)" rx="10" />
+  
+  <!-- Gym Equipment Illustrations -->
+  <g fill="#ff4d4d" opacity="0.8">
+    <!-- Dumbbells -->
+    <circle cx="150" cy="150" r="30" />
+    <circle cx="250" cy="150" r="30" />
+    <rect x="150" y="145" width="100" height="10" />
+    
+    <!-- Bench -->
+    <rect x="350" y="200" width="150" height="20" rx="5" fill="#333" />
+    <rect x="370" y="220" width="20" height="60" fill="#333" />
+    <rect x="460" y="220" width="20" height="60" fill="#333" />
+    
+    <!-- Exercise Mat -->
+    <rect x="100" y="250" width="180" height="100" rx="5" fill="#666" opacity="0.5" />
+  </g>
+  
+  <!-- People Silhouettes -->
+  <g fill="#333">
+    <!-- Person 1 -->
+    <circle cx="150" cy="280" r="15" /> <!-- Head -->
+    <rect x="145" y="295" width="10" height="30" /> <!-- Body -->
+    <line x1="145" y1="310" x2="130" y2="330" stroke="#333" stroke-width="5" /> <!-- Left Arm -->
+    <line x1="155" y1="310" x2="170" y2="330" stroke="#333" stroke-width="5" /> <!-- Right Arm -->
+    <line x1="145" y1="325" x2="135" y2="350" stroke="#333" stroke-width="5" /> <!-- Left Leg -->
+    <line x1="155" y1="325" x2="165" y2="350" stroke="#333" stroke-width="5" /> <!-- Right Leg -->
+    
+    <!-- Person 2 -->
+    <circle cx="400" cy="180" r="15" /> <!-- Head -->
+    <rect x="395" y="195" width="10" height="30" /> <!-- Body -->
+    <line x1="395" y1="200" x2="375" y2="180" stroke="#333" stroke-width="5" /> <!-- Left Arm -->
+    <line x1="405" y1="200" x2="425" y2="180" stroke="#333" stroke-width="5" /> <!-- Right Arm -->
+    <line x1="395" y1="225" x2="385" y2="250" stroke="#333" stroke-width="5" /> <!-- Left Leg -->
+    <line x1="405" y1="225" x2="415" y2="250" stroke="#333" stroke-width="5" /> <!-- Right Leg -->
+  </g>
+  
+  <text x="50%" y="380" font-family="Arial" font-size="16" fill="#666" text-anchor="middle">Modern Gym Facilities</text>
+</svg>

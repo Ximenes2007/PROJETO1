@@ -1,0 +1,33 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4d79ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2b5bff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grad1)" />
+  
+  <!-- Strength Training Icons -->
+  <g fill="#ffffff">
+    <!-- Dumbbell -->
+    <circle cx="100" cy="150" r="25" opacity="0.9" />
+    <circle cx="220" cy="150" r="25" opacity="0.9" />
+    <rect x="100" y="140" width="120" height="20" opacity="0.9" />
+    
+    <!-- Person Lifting -->
+    <g opacity="0.8">
+      <circle cx="300" cy="90" r="20" /> <!-- Head -->
+      <rect x="290" y="110" width="20" height="40" /> <!-- Body -->
+      <line x1="290" y1="120" x2="260" y2="140" stroke="#ffffff" stroke-width="8" /> <!-- Left Arm -->
+      <line x1="310" y1="120" x2="340" y2="140" stroke="#ffffff" stroke-width="8" /> <!-- Right Arm -->
+      <line x1="290" y1="150" x2="275" y2="200" stroke="#ffffff" stroke-width="8" /> <!-- Left Leg -->
+      <line x1="310" y1="150" x2="325" y2="200" stroke="#ffffff" stroke-width="8" /> <!-- Right Leg -->
+    </g>
+    
+    <!-- Muscle Icon -->
+    <path d="M160,70 C180,50 200,50 220,70 C240,90 240,110 220,130 C200,150 180,150 160,130 C140,110 140,90 160,70 Z" opacity="0.6" />
+  </g>
+  
+  <text x="50%" y="250" font-family="Arial" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">Strength Training</text>
+  <text x="50%" y="280" font-family="Arial" font-size="16" fill="#ffffff" text-anchor="middle" opacity="0.8">Build muscle and increase strength</text>
+</svg>

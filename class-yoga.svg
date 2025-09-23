@@ -1,0 +1,42 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7ed957;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4caf50;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grad1)" />
+  
+  <!-- Yoga Icons -->
+  <g fill="#ffffff">
+    <!-- Yoga Person 1 - Tree Pose -->
+    <g opacity="0.8" transform="translate(120, 100)">
+      <circle cx="0" cy="0" r="15" /> <!-- Head -->
+      <line x1="0" y1="15" x2="0" y2="60" stroke="#ffffff" stroke-width="5" /> <!-- Body -->
+      <line x1="0" y1="25" x2="-25" y2="45" stroke="#ffffff" stroke-width="5" /> <!-- Left Arm -->
+      <line x1="0" y1="25" x2="25" y2="5" stroke="#ffffff" stroke-width="5" /> <!-- Right Arm -->
+      <line x1="0" y1="60" x2="0" y2="100" stroke="#ffffff" stroke-width="5" /> <!-- Right Leg -->
+      <line x1="0" y1="80" x2="-20" y2="60" stroke="#ffffff" stroke-width="5" /> <!-- Left Leg Bent -->
+    </g>
+    
+    <!-- Yoga Person 2 - Warrior Pose -->
+    <g opacity="0.8" transform="translate(280, 100)">
+      <circle cx="0" cy="0" r="15" /> <!-- Head -->
+      <line x1="0" y1="15" x2="0" y2="60" stroke="#ffffff" stroke-width="5" /> <!-- Body -->
+      <line x1="0" y1="25" x2="-30" y2="15" stroke="#ffffff" stroke-width="5" /> <!-- Left Arm -->
+      <line x1="0" y1="25" x2="30" y2="15" stroke="#ffffff" stroke-width="5" /> <!-- Right Arm -->
+      <line x1="0" y1="60" x2="-25" y2="100" stroke="#ffffff" stroke-width="5" /> <!-- Left Leg -->
+      <line x1="0" y1="60" x2="25" y2="100" stroke="#ffffff" stroke-width="5" /> <!-- Right Leg -->
+    </g>
+    
+    <!-- Lotus Flower Icon -->
+    <path d="M200,60 C220,40 240,60 200,80 C160,60 180,40 200,60 Z" opacity="0.6" />
+    <path d="M200,60 C220,80 200,100 180,80 C200,60 200,60 200,60 Z" opacity="0.6" />
+    <path d="M200,60 C180,80 160,60 180,40 C200,60 200,60 200,60 Z" opacity="0.6" />
+    <path d="M200,60 C180,40 200,20 220,40 C200,60 200,60 200,60 Z" opacity="0.6" />
+    <circle cx="200" cy="60" r="10" opacity="0.6" />
+  </g>
+  
+  <text x="50%" y="250" font-family="Arial" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">Yoga Flow</text>
+  <text x="50%" y="280" font-family="Arial" font-size="16" fill="#ffffff" text-anchor="middle" opacity="0.8">Improve flexibility and mindfulness</text>
+</svg>
